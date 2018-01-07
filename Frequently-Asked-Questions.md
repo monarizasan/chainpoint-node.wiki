@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+# Frequently Asked Questions　*2018/1/5翻訳作成
 
 ## Node Registration【ノード登録】
 
@@ -146,7 +146,7 @@ For Chainpoint Nodes we recommend using the public NTP time servers provided by 
 
 Node's are periodically updated. The process of upgrading a Node is relatively simple.
 
-[ノードは定期的にアップデートされます。自分のノードへのアップデートの反映は、下記のように簡単なコマンドを実行するだけで可能です。
+[ノードは定期的にアップデートされます。自分のノードへのアップデートの反映は、下記のように簡単なコマンドを実行するだけで可能です。]
 
 ```
 # cd into your Node directory
@@ -216,7 +216,7 @@ Nodes with version 1.3.3 or higher will also now log rewards to the Node console
 
 ### I am seeing `WARNING : Orphan container` messages in the logs.
 
-### [ログに” WARNING : Orphan container”と出て来ましたが大丈夫ですか。]
+### [ログに” WARNING : `Orphan container`”と出て来ましたが大丈夫ですか。]
 
 We utilize two `docker-compose.yaml` files, one for the main application, and one that is only used if `ntpd` is not running on your system. In such a case we'll start an `ntpd` daemon in a docker container for you. When shutting down the main Node application Docker Compose will complain about this `orphan container` (which is not managed by the primary config). This warning can be safely ignored (the Docker team is working on a fix for this).
 
