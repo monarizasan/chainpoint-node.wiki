@@ -228,35 +228,71 @@ We utilize two `docker-compose.yaml` files, one for the main application, and on
 
 This may be memory related.
 
-You might want to increase the RAM on your server and/or add a Swap file. See [https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04)
+[これはメモリ関連の問題に起因している可能性があります。]
+
+You might want to increase the RAM on your server and/or add a Swap file. See 
+
+[サーバのRAMを増やすか、スワップファイルの設定が必要な場合は下記を参照してください。]
+
+[https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04)
 
 ### I am seeing `Killed` or `Error 137` in my Node logs.
 
-This likely means that your Node has been killed by the Linux OOM (Out Of Memory) reaper. See [https://bobcares.com/blog/error-137-docker/](https://bobcares.com/blog/error-137-docker/)
+### [ログにkilledとかError 137とか出て来ましたが大丈夫ですか。]
 
-You might want to increase the RAM on your server and/or add a Swap file. See [https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04)
+This likely means that your Node has been killed by the Linux OOM (Out Of Memory) reaper. See
+
+[ノードがLinux OOM (Out Of Memory) reaperによって停止させられてしまっている可能性があります。下記のリンクを参照してください。]
+
+[https://bobcares.com/blog/error-137-docker/](https://bobcares.com/blog/error-137-docker/)
+
+You might want to increase the RAM on your server and/or add a Swap file. See 
+
+[サーバのRAMを増やすか、スワップファイルの設定が必要な場合は下記のリンクを参照してください。]
+
+[https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04)
 
 ### Has my Node received any hashes?
 
+### [ノードがハッシュを受け取ったかどうかはどうやって確認したらいいですか？]
+
 You can scan your logs for an entry that shows `aggregation` events. Aggregation is what happens when one or more hashes come in, and new Merkle tree is built.
+
+[ログから`aggregation`で抽出すると該当部分を得ることができます。Aggregationはハッシュを受け取り、新たなマークルツリーが確立された時に起こるイベントです。]
 
 `[sudo] sudo docker-compose logs -t | grep -i 'aggregation'`
 
 ### How can I find and backup my private Node Authentication Key?
 
+### [自分のノードの登録キーはどのように確認できますか？また、どのようにバックアップしたらよいですか？]
+
 Documentation on the import/export of authentication keys can be found in the [README](https://github.com/chainpoint/chainpoint-node#node-authentication-keys).
+
+[登録キーのインポート/エクスポートについては[README](https://github.com/chainpoint/chainpoint-node#node-authentication-keys)に記載されています。]
 
 ### How can I re-import my private Node Authentication Key if I've moved to a new machine or wiped my data?
 
+### [サーバを引っ越した時やデータが消失した場合にどのように登録キーを再インポートしたらいいですか？]
+
 Documentation on the import/export of authentication keys can be found in the [README](https://github.com/chainpoint/chainpoint-node#node-authentication-keys).
+
+[登録キーのインポート/エクスポートについては[README](https://github.com/chainpoint/chainpoint-node#node-authentication-keys)に記載されています。]
 
 ### How can I escape from viewing `make logs`?
 
+'make logs'でログが記述されていく画面からどうやって離脱したらいいかわからないのですが？
+
 Press the `control` + `c` keys at the same time.
+
+[Control と cを同時に押すことで終了できます。]
 
 ### I see an error like `ERROR: Couldn't connect to Docker daemon at http+docker://localunixsocket`. Help?
 
+### [ERROR: Couldn't connect to Docker daemon at　http+docker://localunixsocket.というエラーが出ました。どうしたらいいですか？]
+
 If you see an error such as:
+
+[下記のようなエラーが出た場合、]
 
 ```
 ERROR: Couldn't connect to Docker daemon at http+docker://localunixsocket - is it running?
@@ -265,3 +301,5 @@ If it's at a non-standard location, specify the URL with the DOCKER_HOST environ
 ```
 
 This likely means that you tried to run a Docker command but your local user doesn't have permissions to control Docker or `docker-compose`. Try adding `sudo` at the front of your command.
+
+[ローカルユーザーの権限ではDocker またはdocker-composeを実行できない可能性があります。コマンド実行時に頭にsudoをつけてみてください。]
