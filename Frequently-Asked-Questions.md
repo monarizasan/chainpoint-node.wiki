@@ -1,4 +1,4 @@
-# Frequently Asked Questions　*2018/1/5翻訳作成
+# Frequently Asked Questions(*2018/1/5翻訳作成)
 
 ## Node Registration【ノード登録】
 
