@@ -38,7 +38,7 @@ The current implementation of the Node application firewall requires a restart o
 
 ### When I try to register my Node I see an Error “Maximum number of Node registrations has been reached” (status code 403)?
 
-### [ノードを登録しようとしたところ、“Maximum number of Node registrations has been reached” (status code 403)?というエラーが出てしまいました。]
+### [ノードを登録しようとしたところ、“Maximum number of Node registrations has been reached” (status code 403)というエラーが出てしまいました。]
 
 The number of nodes that can register has been temporary limited. We will periodically increase the maximum registered Nodes. Please try again later.
 
@@ -46,7 +46,7 @@ The number of nodes that can register has been temporary limited. We will period
 
 ### When I try to register my Node I see an Error “Node version `1.2.0` or greater required” (status code 426)?
 
-### [ノードを登録しようとしたところ、“Node version 1.2.0 or greater required” (status code 426)?というエラーが出てしまいました。]
+### [ノードを登録しようとしたところ、“Node version 1.2.0 or greater required” (status code 426)というエラーが出てしまいました。]
 
 To register, you must run the latest supported version of the Node software. Please upgrade and try again.
 
@@ -54,7 +54,7 @@ To register, you must run the latest supported version of the Node software. Ple
 
 ### When I try to register my Node I see an Error “TNT address `ETH_ADDRESS` does not have the minimum balance of `5000` TNT for Node operation” (status code 403)?
 
-### [ノードを登録しようとしたところ、“TNT address ETH_ADDRESS does not have the minimum balance of 5000 TNT for Node operation” (status code 403)?というエラーが出てしまいました。]
+### [ノードを登録しようとしたところ、“TNT address `ETH_ADDRESS` does not have the minimum balance of `5000` TNT for Node operation” (status code 403)というエラーが出てしまいました。]
 
 The Ethereum address associated with your Node does not have the minimum required TNT balance. Please assign TNT to this address before trying again.
 
@@ -62,7 +62,7 @@ The Ethereum address associated with your Node does not have the minimum require
 
 ### When I try to register my Node I see an Error “the Ethereum address provided is already registered” (status code 409)?
 
-### [ノードを登録しようとしたところ、“the Ethereum address provided is already registered” (status code 409)?というエラーが出てしまいました。]
+### [ノードを登録しようとしたところ、“the Ethereum address provided is already registered” (status code 409)というエラーが出てしまいました。]
 
 Registration requires each Node to have a unique Ethereum address. Please create a new address, send the proper minimum balance of TNT to the address, and try again.
 
@@ -70,7 +70,7 @@ Registration requires each Node to have a unique Ethereum address. Please create
 
 ### When I try to register my Node I see an Error “the public URI provided is already registered” (status code 409)?
 
-### [ノードを登録しようとしたところ、“the public URI provided is already registered” (status code 409)?というエラーが出てしまいました。]
+### [ノードを登録しようとしたところ、“the public URI provided is already registered” (status code 409)というエラーが出てしまいました。]
 
 Registration requires each Node to provide a unique IPv4 address. Please ensure that the public URI in your `.env` file is unique to your Node, and try again.
 
@@ -218,7 +218,7 @@ Nodes with version 1.3.3 or higher will also now log rewards to the Node console
 
 ### I am seeing `WARNING : Orphan container` messages in the logs.
 
-### [ログに” WARNING : `Orphan container`”と出て来ましたが大丈夫ですか。]
+### [ログに” `WARNING : Orphan container`”と出て来ましたが大丈夫ですか。]
 
 We utilize two `docker-compose.yaml` files, one for the main application, and one that is only used if `ntpd` is not running on your system. In such a case we'll start an `ntpd` daemon in a docker container for you. When shutting down the main Node application Docker Compose will complain about this `orphan container` (which is not managed by the primary config). This warning can be safely ignored (the Docker team is working on a fix for this).
 
@@ -226,7 +226,7 @@ We utilize two `docker-compose.yaml` files, one for the main application, and on
 
 ### I am seeing `Range Error, Array Buffer allocation failed...` messages in the logs. What gives?
 
-### [ログに”Range Error, Array Buffer allocation failed...”と出て来ましたが大丈夫ですか。]
+### [ログに`Range Error, Array Buffer allocation failed...`と出て来ましたが大丈夫ですか。]
 
 This may be memory related.
 
@@ -240,7 +240,7 @@ You might want to increase the RAM on your server and/or add a Swap file. See
 
 ### I am seeing `Killed` or `Error 137` in my Node logs.
 
-### [ログにkilledとかError 137とか出て来ましたが大丈夫ですか。]
+### [ログに`killed`とか`Error 137`とか出て来ましたが大丈夫ですか。]
 
 This likely means that your Node has been killed by the Linux OOM (Out Of Memory) reaper. See
 
@@ -282,7 +282,7 @@ Documentation on the import/export of authentication keys can be found in the [R
 
 ### How can I escape from viewing `make logs`?
 
-'make logs'でログが記述されていく画面からどうやって離脱したらいいかわからないのですが？
+`make logs`でログが記述されていく画面からどうやって離脱したらいいかわからないのですが？
 
 Press the `control` + `c` keys at the same time.
 
@@ -290,7 +290,7 @@ Press the `control` + `c` keys at the same time.
 
 ### I see an error like `ERROR: Couldn't connect to Docker daemon at http+docker://localunixsocket`. Help?
 
-### [ERROR: Couldn't connect to Docker daemon at　http+docker://localunixsocket.というエラーが出ました。どうしたらいいですか？]
+### [`ERROR: Couldn't connect to Docker daemon at　http+docker://localunixsocket.`というエラーが出ました。どうしたらいいですか？]
 
 If you see an error such as:
 
@@ -304,4 +304,4 @@ If it's at a non-standard location, specify the URL with the DOCKER_HOST environ
 
 This likely means that you tried to run a Docker command but your local user doesn't have permissions to control Docker or `docker-compose`. Try adding `sudo` at the front of your command.
 
-[ローカルユーザーの権限ではDocker またはdocker-composeを実行できない可能性があります。コマンド実行時に頭にsudoをつけてみてください。]
+[ローカルユーザーの権限ではdocker または`docker-compose`を実行できない可能性があります。コマンド実行時に先頭に`sudo`をつけてみてください。]
