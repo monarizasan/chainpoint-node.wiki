@@ -1,7 +1,8 @@
 # Frequently Asked Questions
 
 2018/1/5翻訳作成 
-[Telegramの日本語非公式グループ](https://t.me/joinchat/ECnF-kt-c-uamkn0lC1wQw)
+
+他のご不明な点はTelegramのグループもご参照ください。[Telegramの日本語非公式グループ](https://t.me/joinchat/ECnF-kt-c-uamkn0lC1wQw)
 
 ## Node Registration【ノード登録】
 
