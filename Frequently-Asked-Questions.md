@@ -1,6 +1,8 @@
 # Frequently Asked Questions
 
-2018/1/5翻訳作成 
+2018/1/5 翻訳作成 
+
+2018/1/26 リワード額変更に伴いリワードの記載を1000TNTから1250TNTに変更
 
 他のご不明な点はTelegramのグループもご参照ください。[Telegramの日本語非公式グループ](https://t.me/joinchat/ECnF-kt-c-uamkn0lC1wQw)
 
@@ -18,9 +20,9 @@ Currently, you need a minimum balance of 5000 TNT assigned to the Ethereum addre
 
 ### [TNTのリワードは現在どうなっていますか？]
 
-A single node will receive 1,000 TNT every thirty minutes. The Node that will receive this reward is chosen randomly once every thirty minutes from the list of eligible Nodes. Nodes that are eligible for rewards must have passed all audit checks for the last two hours. Only one Node is chosen for each thirty minute reward period.
+A single node will receive 1,250 TNT every thirty minutes. The Node that will receive this reward is chosen randomly once every thirty minutes from the list of eligible Nodes. Nodes that are eligible for rewards must have passed all audit checks for the last two hours. Only one Node is chosen for each thirty minute reward period.
 
-[30分ごとに全てのノードのうち一つのノードに1000TNTが当たります。当選ノードは、有効なノードと判定されたノードリストの中から30分ごとにランダムに決定されます。有効なノードと判定されて抽選のリストに入るためには、ノードは直前2時間のノードチェックをパスしている必要があります。30分ごとの当選ノードの選出で選ばれるノードは毎回1つだけです。]
+[30分ごとに全てのノードのうち一つのノードに1250TNTが当たります。当選ノードは、有効なノードと判定されたノードリストの中から30分ごとにランダムに決定されます。有効なノードと判定されて抽選のリストに入るためには、ノードは直前2時間のノードチェックをパスしている必要があります。30分ごとの当選ノードの選出で選ばれるノードは毎回1つだけです。]
 
 ### How is the new registration handling my old Auth (HMAC) keys?
 
