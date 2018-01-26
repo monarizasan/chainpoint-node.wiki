@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+原文のリンク先 https://github.com/chainpoint/chainpoint-node/wiki/Frequently-Asked-Questions
+
 2018/1/5 翻訳作成 
 
 2018/1/26 リワード額変更に伴いリワードの記載を1000TNTから1250TNTに変更
